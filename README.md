@@ -2,6 +2,25 @@
 
 A responsive React loan EMI calculator that estimates monthly repayments, total interest, and total amount payable.
 
+## Project structure
+
+```
+loan-emi-calculator/
+├── public/                 # Browser assets (transparent favicon)
+├── src/
+│   ├── components/         # Reusable UI components
+│   │   └── InputField.jsx
+│   ├── utils/              # EMI calculation and validation logic
+│   │   └── emi.js
+│   ├── App.jsx             # Main application screen
+│   ├── main.jsx            # React entry point
+│   └── styles.css          # Responsive application styles
+├── .gitignore              # Files excluded from GitHub
+├── index.html
+├── package.json
+└── README.md
+```
+
 ## Features
 
 - Calculates EMI using the standard reducing-balance formula
